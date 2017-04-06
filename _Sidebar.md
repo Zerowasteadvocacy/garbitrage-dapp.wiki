@@ -1,0 +1,1 @@
+[Won 2nd Place NEWS](http://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/How-to-win-at-an-IoT-hackathon)
